@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emergency Contact Information</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.notice {
+    background: #fff3cd;
+    border: 1px solid #ffeeba;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.section {
+    margin-top: 25px;
+}
+
+.contact-button {
+    display: block;
+    text-decoration: none;
+    background: #007aff;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.contact-button:hover {
+    opacity: 0.9;
+}
+
+.info {
+    margin-top: 10px;
+    line-height: 1.8;
+}
+
+.footer {
+    margin-top: 30px;
+    text-align: center;
+    font-size: 0.9em;
+    color: #666;
+}
+
+.photo {
+    display: block;
+    margin: 0 auto 20px auto;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ddd;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+    <!-- Optional photo -->
+    <!-- Replace photo.jpg with your own image file -->
+    <!--
+    <img src="photo.jpg" alt="Photo of owner" class="photo">
+    -->
+
+    <h1>YOUR NAME</h1>
+
+    <div class="notice">
+        If I am lost, injured, or unable to communicate, please contact one of the people below.
+    </div>
+
+    <div class="section">
+        <h2>Primary Emergency Contact</h2>
+
+        <div class="info">
+            <strong>Name:</strong> Jane Smith<br>
+            <strong>Relationship:</strong> Spouse
+        </div>
+
+        <a class="contact-button"
+           href="tel:+447700900001">
+           Call Jane Smith
+        </a>
+    </div>
+
+    <div class="section">
+        <h2>Secondary Emergency Contact</h2>
+
+        <div class="info">
+            <strong>Name:</strong> David Smith<br>
+            <strong>Relationship:</strong> Brother
+        </div>
+
+        <a class="contact-button"
+           href="tel:+447700900002">
+           Call David Smith
+        </a>
+    </div>
+
+    <div class="section">
+        <h2>Owner Contact Details</h2>
+
+        <div class="info">
+            Email:
+            <a href="mailto:your@email.com">
+                your@email.com
+            </a>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Medical Information</h2>
+
+        <div class="info">
+            Blood Type: __________<br>
+            Allergies: None Known<br>
+            Medical Conditions: None Known<br>
+            Medications: None
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>If Property Is Found</h2>
+
+        <div class="info">
+            If you have found my wallet, phone, keys, luggage, or other property,
+            please contact one of the emergency contacts listed above.
+        </div>
+    </div>
+
+    <div class="footer">
+        Last Updated: June 2026
+    </div>
+
+</div>
+
+</div>
+
+</body>
+</html>
